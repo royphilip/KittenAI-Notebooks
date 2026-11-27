@@ -1,13 +1,15 @@
+**English** · [Bahasa Indonesia](README.id.md)
+
 # 🐾 Kitten AI Academy — Companion Notebooks (`KittenAI-Notebooks`)
 
 Official public companion repository for **Kitten AI Academy** by [Roy Philip](https://royphilip.xyz) ([@royphilip_](https://x.com/royphilip_)).
 
-- 🇬🇧 **Read the full book free online (English):** https://kittenai.royphilip.xyz
-- 🇮🇩 **Baca buku lengkap gratis secara daring (Bahasa Indonesia):** https://kittenai.royphilip.xyz/id
+- **Read the full book free online (English):** https://kittenai.royphilip.xyz
+- **Indonesian Web Edition:** https://kittenai.royphilip.xyz/id
 
 ---
 
-## What's Inside / Isi Repositori
+## What's Inside
 
 ### 1. Tier 1 — Optional Micro-Notebooks (`micro-notebooks/`)
 Short, 10–30 minute CPU-friendly exercises paired directly with individual chapters (no internet downloads or paid API keys required):
@@ -33,7 +35,12 @@ Self-check phase readiness milestones with deterministic `run_validation()` asse
 
 ---
 
-## Quickstart / Cara Menjalankan
+## Quickstart
+
+### Run in Google Colab (No Setup)
+Open any notebook directly in Google Colab using the official URL format `https://colab.research.google.com/github/royphilip/KittenAI-Notebooks/blob/main/<path-to-notebook>.ipynb`, or click the **Open in Colab** badge at the top of each checkpoint notebook.
+
+### Run Locally (CPU-Friendly, Offline After Setup)
 
 ```bash
 git clone https://github.com/royphilip/KittenAI-Notebooks.git
@@ -46,11 +53,11 @@ jupyter notebook
 
 ---
 
-## Errata & Feedback / Laporan Koreksi Teknis
+## Errata & Feedback
 
-Found a bug in a notebook or a typo/technical errata in either edition of the book? Open an issue in this repository's [Issues](https://github.com/royphilip/KittenAI-Notebooks/issues) tab!
+Found a bug in a notebook or a typo/technical erratum in either edition of the book? Open an issue in this repository's [Issues](https://github.com/royphilip/KittenAI-Notebooks/issues) tab!
 
-## License / Lisensi
+## License
 
 All companion notebooks and Python code in this repository are licensed under the **MIT License** (see [`LICENSE`](LICENSE)).  
 Book prose, translations, illustrations, and compiled PDF/EPUB editions remain **© 2026 Roy Philip — All Rights Reserved**.
